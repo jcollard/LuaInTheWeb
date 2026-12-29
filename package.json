@@ -18,7 +18,8 @@
     "ci": "node scripts/ci-local.js",
     "ci:quick": "node scripts/ci-local.js --skip-e2e",
     "ci:scope": "node scripts/ci-local.js --scope",
-    "duplicates": "jscpd"
+    "duplicates": "jscpd",
+    "postinstall": "node scripts/diag-hook.js"
   },
   "devDependencies": {
     "husky": "^9.1.7",
